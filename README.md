@@ -24,7 +24,17 @@ Classic:
 
 ## Install
 
-Clone this repository as `LiquidGlass` in the `Plugins` folder of LMS and restart LMS. On Debian:
+Needs LMS 9.0 or later. Use one of these two ways, not both.
+
+**From LMS itself:** open **Settings > Manage Plugins**, add this address under **Additional Repositories** and save:
+
+```
+https://raw.githubusercontent.com/MadPatrick/lms_Liquidglass/main/repo.xml
+```
+
+Then tick **Liquid Glass** in the list of plugins, save and restart LMS. New versions show up on the same page.
+
+**With git:** clone this repository as `LiquidGlass` in the `Plugins` folder of LMS and restart LMS. On Debian:
 
 ```
 sudo git clone https://github.com/MadPatrick/lms_Liquidglass.git /var/lib/squeezeboxserver/Plugins/LiquidGlass
@@ -37,12 +47,18 @@ In Material, every browser switches to the theme as soon as you open or reload i
 
 ## Update
 
+Installed from LMS: update on the page **Manage Plugins**, as with other plugins. Installed with git:
+
 ```
 sudo git -C /var/lib/squeezeboxserver/Plugins/LiquidGlass pull
 ```
 
-Changes in colours and style show up after reloading the page. Restart LMS when `Plugin.pm`, `strings.txt` or a file in `HTML` has changed.
+Changes in colours and style show up after reloading the page. Restart LMS when `Plugin.pm`, `strings.txt`, `install.xml` or a file in `HTML` has changed.
 
 ## Remove
 
-Choose **Standard** in the LMS settings and reload Material once in your browsers. Then remove the folder `LiquidGlass` and the file `material-skin/themes/dark/Liquid-Glass.css` in the LMS prefs folder, and restart LMS.
+Choose **Standard** in the LMS settings and reload Material once in your browsers. Then remove the plugin on the page **Manage Plugins**, or delete the folder `LiquidGlass` if you installed it with git. Delete the file `material-skin/themes/dark/Liquid-Glass.css` in the LMS prefs folder and restart LMS.
+
+## New version
+
+Raise the version number in `install.xml` and push. GitHub then makes the release with the zip file and updates `repo.xml` by itself.

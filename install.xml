@@ -2,16 +2,17 @@
 <extension>
   <name>PLUGIN_LIQUIDGLASS</name>
   <module>Plugins::LiquidGlass::Plugin</module>
-  <version>2.1.0</version>
+  <version>2.1.1</version>
   <description>PLUGIN_LIQUIDGLASS_DESC</description>
   <creator>MadPatrick</creator>
-  <category>misc</category>
+  <category>skin</category>
   <id>5B0B2D5E-7C0A-4F0E-9C55-2B7A6D1F4A11</id>
+  <homepageURL>https://github.com/MadPatrick/lms_Liquidglass</homepageURL>
   <defaultState>enabled</defaultState>
   <type>2</type>
   <targetApplication>
     <id>SqueezeCenter</id>
-    <minVersion>7.9.0</minVersion>
+    <minVersion>9.0</minVersion>
     <maxVersion>*</maxVersion>
   </targetApplication>
 </extension>

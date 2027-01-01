@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<extensions>
+  <details>
+    <title lang="EN">Liquid Glass</title>
+  </details>
+  <plugins>
+    <plugin name="LiquidGlass" version="0" minTarget="9.0" maxTarget="*">
+      <title lang="EN">Liquid Glass</title>
+      <desc lang="EN">Dark glass theme for every web interface, Material included. Switch it on in Settings, Interface, Theme.</desc>
+      <desc lang="NL">Donker glazen thema voor alle webinterfaces, ook voor Material. Aan te zetten bij Instellingen, Interface, Thema.</desc>
+      <url></url>
+      <sha></sha>
+      <link>https://github.com/MadPatrick/lms_Liquidglass</link>
+      <creator>MadPatrick</creator>
+      <category>skin</category>
+    </plugin>
+  </plugins>
+</extensions>

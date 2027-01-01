@@ -1,0 +1,6 @@
+# not needed in the zip that LMS installs
+.gitattributes export-ignore
+.github        export-ignore
+README.md      export-ignore
+repo.xml       export-ignore
+screenshots    export-ignore
