@@ -1,0 +1,16 @@
+[% WRAPPER setting title="PLUGIN_LIQUIDGLASS_THEME" desc="PLUGIN_LIQUIDGLASS_THEME_DESC" %]
+	<select class="stdedit" name="pref_liquidglass" id="liquidglass">
+		<option [% UNLESS liquidglassTheme %]selected [% END %]value="">[% "PLUGIN_LIQUIDGLASS_NONE" | string %]</option>
+		<option [% IF liquidglassTheme %]selected [% END %]value="1">Liquid Glass</option>
+	</select>
+	<script>
+	// Material: follow the saved choice at once, both the page around these settings and this page itself
+	if (/^\/material\//.test(location.pathname)) {
+		const key = 'lms-material::theme', before = localStorage.getItem(key);
+		const script = parent.document.createElement('script');
+		script.src = '/material/plugins/LiquidGlass/material.js';
+		script.onload = () => { if (localStorage.getItem(key) !== before) location.replace(location.pathname); };
+		parent.document.body.appendChild(script);
+	}
+	</script>
+[% END %]

@@ -1,6 +1,0 @@
-[% WRAPPER setting title="PLUGIN_LIQUIDGLASS_THEME" desc="PLUGIN_LIQUIDGLASS_THEME_DESC" %]
-	<select class="stdedit" name="pref_liquidglass" id="liquidglass">
-		<option [% UNLESS liquidglassTheme %]selected [% END %]value="">[% "PLUGIN_LIQUIDGLASS_NONE" | string %]</option>
-		<option [% IF liquidglassTheme %]selected [% END %]value="1">Liquid Glass</option>
-	</select>
-[% END %]

@@ -1,0 +1,18 @@
+PLUGIN_LIQUIDGLASS
+	EN	Liquid Glass
+
+PLUGIN_LIQUIDGLASS_DESC
+	EN	Dark glass theme for every web interface. Switch it on in Settings, Interface, Theme.
+	NL	Donker glazen thema voor alle webinterfaces. Aan te zetten bij Instellingen, Interface, Thema.
+
+PLUGIN_LIQUIDGLASS_THEME
+	EN	Theme
+	NL	Thema
+
+PLUGIN_LIQUIDGLASS_THEME_DESC
+	EN	The theme changes colours and style of every web interface, Material included. The web interface chosen above stays the same.
+	NL	Het thema verandert kleuren en stijl van alle webinterfaces, ook van Material. De webinterface die je hierboven kiest blijft gelijk.
+
+PLUGIN_LIQUIDGLASS_NONE
+	EN	Standard
+	NL	Standaard

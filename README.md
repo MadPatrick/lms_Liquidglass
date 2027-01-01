@@ -1,21 +1,30 @@
 # lms_Liquidglass
 
-Liquid Glass: a dark glass theme for the web interface and the settings pages of Lyrion Music Server (LMS 9.x).
+Liquid Glass: a dark glass theme for the web interface and the settings pages of Lyrion Music Server (LMS). One plugin, one choice, for every web interface: Material, Default, Classic, Light and Logic Turquoise.
 
-## Contents
+No file of the server or of a web interface is changed.
 
-- `LiquidGlass/` is a plugin. It adds a "Theme" choice below "Web Interface" in Settings, Interface. The theme is added to the stylesheet of the selected web interface (Default, Logic, Classic, EN) when it is sent out. No file of the server or of a skin is changed.
-- `material/Liquid-Glass.css` is a user theme for the Material skin. It then shows up in the theme list of Material.
+## Install
 
-## Install the plugin
+Clone this repository as `LiquidGlass` in the `Plugins` folder of LMS and restart LMS. On Debian:
 
-1. Copy the folder `LiquidGlass` to the `Plugins` folder of LMS (Debian package: `/var/lib/squeezeboxserver/Plugins/`).
-2. Make the files readable for the LMS user (`squeezeboxserver`).
-3. Restart LMS.
-4. Choose "Liquid Glass" at Settings, Interface, Theme.
+```
+sudo git clone https://github.com/MadPatrick/lms_Liquidglass.git /var/lib/squeezeboxserver/Plugins/LiquidGlass
+sudo systemctl restart lyrionmusicserver
+```
 
-Remove the folder and restart LMS to uninstall.
+Then choose **Settings > Interface > Theme > Liquid Glass**.
 
-## Install the Material theme
+In Material, every browser switches to the theme as soon as you open or reload it. You can still pick another theme in Material itself (menu > Interface > Theme) for one browser. Choosing **Standard** in the LMS settings brings back the theme a browser had before.
 
-Copy `material/Liquid-Glass.css` to `<LMS prefs folder>/material-skin/themes/dark/` (Debian package: `/var/lib/squeezeboxserver/prefs/material-skin/themes/dark/`). No restart is needed. Choose "Liquid Glass" in the theme list of Material (Material shows the dash as a space).
+## Update
+
+```
+sudo git -C /var/lib/squeezeboxserver/Plugins/LiquidGlass pull
+```
+
+Changes in colours and style show up after reloading the page. Restart LMS when `Plugin.pm`, `strings.txt` or a file in `HTML` has changed.
+
+## Remove
+
+Choose **Standard** in the LMS settings and reload Material once in your browsers. Then remove the folder `LiquidGlass` and the file `material-skin/themes/dark/Liquid-Glass.css` in the LMS prefs folder, and restart LMS.
