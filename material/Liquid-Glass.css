@@ -142,7 +142,8 @@ html body:not(#_):not(#_) .settings-list .v-text-field:not(.v-text-field--solo):
 html body:not(#_):not(#_) .settings-list .v-text-field:not(.v-text-field--solo):not(.lib-search):has(input[type=number]){max-width:130px}
 /* compact: less empty height in settings, dialogs and menus */
 html body:not(#_):not(#_) .settings-list .dialog-padding,html body:not(#_):not(#_) .v-dialog--fullscreen .v-card__text .dialog-padding{height:14px!important}
-html body:not(#_):not(#_) .v-dialog--fullscreen .v-card__text .about-header{margin-bottom:4px}
+html body:not(#_):not(#_) .v-dialog .about-header{margin-bottom:4px!important}
+html body:not(#_):not(#_) .v-dialog .about-header ~ .dialog-padding,html body:not(#_):not(#_) .v-dialog .about-header ~ * .dialog-padding{height:14px!important}
 html body:not(#_):not(#_) .settings-list .settings-sub-pad{height:4px!important}
 html body:not(#_):not(#_) .settings-list .dialog-bottom-pad{height:2px}
 html body:not(#_):not(#_) .settings-list .v-list__tile{margin-top:3px!important;margin-bottom:3px!important;min-height:0}
