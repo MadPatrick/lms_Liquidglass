@@ -29,7 +29,7 @@ Needs LMS 9.0 or later. Use one of these two ways, not both.
 **From LMS itself:** open **Settings > Manage Plugins**, add this address under **Additional Repositories** and save:
 
 ```
-https://raw.githubusercontent.com/MadPatrick/lms_Liquidglass/main/repo.xml
+https://raw.githubusercontent.com/MadPatrick/lms_repo/main/repo.xml
 ```
 
 Then tick **Liquid Glass** in the list of plugins, save and restart LMS. New versions show up on the same page.
@@ -61,4 +61,4 @@ Choose **Standard** in the LMS settings and reload Material once in your browser
 
 ## New version
 
-Raise the version number in `install.xml` and push. GitHub then makes the release with the zip file and updates `repo.xml` by itself.
+Raise the version number in `install.xml` and push. GitHub then makes the release with the zip file and updates `repo.xml` by itself. [lms_repo](https://github.com/MadPatrick/lms_repo) picks that up within six hours.
