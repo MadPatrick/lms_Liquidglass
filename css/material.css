@@ -166,8 +166,9 @@ html body:not(#_):not(#_) .avs-section .v-text-field > .v-input__control > .v-te
 html body:not(#_):not(#_) .avs-section .v-text-field:not(.v-select) > .v-input__control{margin-top:0!important}
 html body:not(#_):not(#_) .v-dialog:not(.v-dialog--fullscreen) .settings-list .v-text-field > .v-input__control > .v-input__slot{margin-bottom:6px!important}
 /* plugins page: slate group headers whatever accent colour is chosen, no box for an empty group, visible icons */
-html body:not(#_) #settingsRegion .prefHead.collapsableSection[class]{background:rgba(148,163,184,.16) !important;color:#EEF3FF !important;border-radius:8px !important}
+html body:not(#_) #settingsRegion .prefHead.collapsableSection[class]{background:rgba(148,163,184,.16) !important;color:#EEF3FF !important;border-radius:8px !important;padding-left:8px !important}
 html body:not(#_) #settingsRegion .prefHead.collapsableSection[class]:hover{background:rgba(148,163,184,.26) !important}
 html body:not(#_) #settingsRegion div.settingSection.pluginList:not(:has(li)){display:none !important}
 html body:not(#_) img[src^="/material/html/images/"][src$=".svg"],html body:not(#_) img[src^="/html/images/"][src$=".svg"]{filter:invert(1) brightness(.9) !important;background:transparent !important}
 html body:not(#_) .custom-select-container select[name],html body:not(#_) .custom-select-container select{border:0 !important}
+html body:not(#_) .custom-select-container:not(.is-open) .custom-select-panel{border:0 !important;box-shadow:none !important}
