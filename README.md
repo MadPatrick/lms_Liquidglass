@@ -4,6 +4,24 @@ Liquid Glass: a dark glass theme for the web interface and the settings pages of
 
 No file of the server or of a web interface is changed.
 
+## Screenshots
+
+Choosing the theme in the LMS settings:
+
+![Settings, Interface, with Theme set to Liquid Glass](screenshots/settings.jpg)
+
+Material:
+
+![Home page of Material](screenshots/material.jpg)
+
+Default:
+
+![Default web interface](screenshots/default.jpg)
+
+Classic:
+
+![Classic web interface](screenshots/classic.jpg)
+
 ## Install
 
 Clone this repository as `LiquidGlass` in the `Plugins` folder of LMS and restart LMS. On Debian:
