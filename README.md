@@ -18,4 +18,4 @@ Remove the folder and restart LMS to uninstall.
 
 ## Install the Material theme
 
-Copy `material/Liquid-Glass.css` to `<LMS prefs folder>/material-skin/themes/dark/` (Debian package: `/var/lib/squeezeboxserver/prefs/material-skin/themes/dark/`). No restart is needed. Choose "Liquid-Glass" in the theme list of Material.
+Copy `material/Liquid-Glass.css` to `<LMS prefs folder>/material-skin/themes/dark/` (Debian package: `/var/lib/squeezeboxserver/prefs/material-skin/themes/dark/`). No restart is needed. Choose "Liquid Glass" in the theme list of Material (Material shows the dash as a space).
