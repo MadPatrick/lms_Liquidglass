@@ -2,7 +2,7 @@
 <extension>
   <name>PLUGIN_LIQUIDGLASS</name>
   <module>Plugins::LiquidGlass::Plugin</module>
-  <version>2.1.1</version>
+  <version>2.1.2</version>
   <description>PLUGIN_LIQUIDGLASS_DESC</description>
   <creator>MadPatrick</creator>
   <category>skin</category>

@@ -366,3 +366,6 @@ select[name=property_backgroundtype]:has(option[value=""]:checked) {
 }
 html body hr { border: 0; border-top: 1px solid var(--lg-border); margin: 6px 12px; }
 html body input[type=number] { border: 1px solid var(--lg-border) !important; border-radius: 7px !important; background-color: var(--lg-field) !important; padding: 0 9px !important; }
+
+/* plugins page: no box for a group without plugins */
+.settingSection.pluginList:not(:has(li)) { display: none !important; }
