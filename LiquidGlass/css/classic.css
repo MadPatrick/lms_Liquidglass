@@ -1,0 +1,33 @@
+
+/* ---------- Classic and Light: their own layout, built from frames ---------- */
+html, html:not(:has(> body.main)):not(:has(> body.singlePanel)) { background: var(--lg-wall) !important; background-attachment: fixed !important; min-height: 100%; }
+html body, body table, body p, body li, body ol, body ul, body dl, body dd, body td, body th, body h5, body .stdclick, body .stdedit,
+body .exlisting, .attributeBold, .bar, .pagebar, .valueBold, .largeAttribute, #playingStatus, #currentPlaylistLabel,
+#currentPlaylistCommands, .statusarea, #statusMessage, .textfield, pre, code, .linkbtn, .exnowplaying, .exboldnowplaying,
+.homeMenuSection div, .settingSection div, div#topGraphicMenu3 #playingSong, div#topGraphicMenu3 #statusMessage { color: var(--lg-text); }
+body, body table, body input, body select, body textarea, body p, body li { font-size: 12.5px; }
+.valueSelected { color: #8DB8FF; }
+.textfield { background: transparent; }
+.odd, .even, .lightgrey, .medgrey, .darkgrey, .dmedgrey, .greyline { background-color: transparent; }
+.odd { background-color: rgba(255, 255, 255, .04); }
+.browsedbListItem:hover, .browsedbListItemFullWidth:hover { background-color: var(--lg-hover); border-radius: 9px; }
+#currentListItem { border: 1px solid var(--lg-accent); border-radius: 9px; background-color: rgba(47, 124, 246, .22); }
+div#topGraphicBox, div#topGraphicMenu1, div#topGraphicMenu2, div#topGraphicMenu3, div#homeMenu, div#playList, .homeMenuSection ul {
+	background: transparent;
+	border-color: var(--lg-border);
+}
+div#playList { border-top-color: var(--lg-border); }
+.homeMenuSection div { background: var(--lg-glass); border: 1px solid var(--lg-border); border-radius: 9px; height: auto; padding: 5px 10px; font-size: 12.5px; }
+div#albumPopup, #closeAlbumText { background: var(--lg-panel); color: var(--lg-text); border-color: var(--lg-border); border-radius: 12px; }
+div#albumBackground { background: #0E1015; }
+
+/* settings pages opened inside these skins */
+#statusarea.statusarea { background: transparent; border: 0; margin: 0 12px; padding: 0; }
+#innerSettingsBlock { border-color: var(--lg-border); border-bottom: 0; padding-top: 6px; box-sizing: border-box; }
+.settingSection .prefHead, .settingSection .groupHead { background: transparent; height: auto; font-size: 12.5px; text-transform: none; padding: 4px 0; margin-top: 0; margin-bottom: 0; }
+.settingGroup .prefHead { margin-left: -276px; }
+.settingGroup .prefDesc { padding-bottom: 3px; color: var(--lg-muted); }
+#prefsSubmit { background: transparent; border-top: 1px solid var(--lg-border); padding: 6px 12px; }
+#prefsSubmit input[type=submit], #prefsSubmit input[type=button] { background: var(--lg-accent); border-color: var(--lg-accent); }
+div.fileselectorautocomplete { background: var(--lg-panel); border-color: var(--lg-border); border-radius: 9px; }
+div.fileselectorautocomplete ul li.selected { background: var(--lg-accent); }

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<extension>
+  <name>PLUGIN_LIQUIDGLASS</name>
+  <module>Plugins::LiquidGlass::Plugin</module>
+  <version>2.0.0</version>
+  <description>PLUGIN_LIQUIDGLASS_DESC</description>
+  <creator>MadPatrick</creator>
+  <category>misc</category>
+  <id>5B0B2D5E-7C0A-4F0E-9C55-2B7A6D1F4A11</id>
+  <defaultState>enabled</defaultState>
+  <type>2</type>
+  <targetApplication>
+    <id>SqueezeCenter</id>
+    <minVersion>7.9.0</minVersion>
+    <maxVersion>*</maxVersion>
+  </targetApplication>
+</extension>

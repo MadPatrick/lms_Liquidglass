@@ -1,0 +1,142 @@
+/* Liquid Glass for Material: base = Material dark theme, then glass rules for settings pages and menus/dialogs */
+:root{--active-color:var(--accent-color);--std-scrollbar-thumb-color:#5f5f5f;--std-scrollbar-thumb-hover-color:#7f7f7f;--std-background-color:#212121;--background-shadow-color:rgba(32, 32, 32, 0.9);--subtoolbar-shadow-color:rgba(32, 32, 32, 0.75);--text-shadow-color:#212121;--active-nav-btn-color:var(--accent-color);--toolbar-volume-color:var(--primary-color);--bottom-position-slider-color:var(--primary-color);--browse-header-color:rgba(64, 64, 64, 0.3);--nav-hover-color:rgba(96, 96, 96, 0.2)!important;--std-popup-background-color:#303030;--popup-border-color:#111111;}.np-info-cover{background-color:#212121;}.lms-toolbar .v-btn__content i.active-btn{color:var(--active-color)!important;}.v-overlay--active:before{opacity:0.8!important;}
+/* Liquid Glass - dark glass theme for the LMS settings menu (Material skin settings iframe). */
+html,body{background:radial-gradient(900px 600px at 6% -10%,rgba(148,163,184,.38),transparent 62%),radial-gradient(900px 600px at 100% 100%,rgba(130,145,160,.28),transparent 62%),#1B1E24 fixed !important;color:#EEF3FF !important}
+#settingsRegion,#innerSettingsBlock,#settingsForm{background:transparent !important}
+.settingSection{background:rgba(40,44,54,.5) !important;border:1px solid rgba(210,218,230,.16) !important;border-radius:14px;padding:10px 16px;margin:10px 0;box-shadow:0 1px 1px rgba(0,0,0,.3),0 12px 32px rgba(0,8,32,.45);-webkit-backdrop-filter:blur(24px) saturate(180%);backdrop-filter:blur(24px) saturate(180%)}
+.settingGroup,.prefHead,.prefDesc{background:transparent !important}
+.prefHead{color:#C9CFDA !important}.prefDesc,.hiddenDesc{color:#9AA3B2 !important}
+input[type=text],input[type=number],input[type=password],textarea,.custom-select-opener{background:rgba(20,23,29,.55) !important;color:#EEF3FF !important;border:1px solid rgba(210,218,230,.16) !important;border-radius:10px !important;padding:6px 9px}
+.custom-select-panel{background:rgba(44,48,58,.97) !important;border:1px solid rgba(210,218,230,.16) !important;border-radius:12px;color:#EEF3FF}
+.custom-select-option.has-focus,.custom-select-option:hover{background:rgba(110,140,190,.3) !important}
+input[type=submit],input[type=button],button:not(.cchSwatch){background:linear-gradient(180deg,#424B5C,#262C38) !important;color:#EEF3FF !important;border:1px solid rgba(210,218,230,.16) !important;border-radius:10px !important}
+input[type=submit]:hover,input[type=button]:hover{filter:brightness(1.2)}
+#saveSettings,#prefsSubmit{background:#2F7CF6 !important;border-color:transparent !important;border-radius:10px !important;width:auto !important;padding:8px 22px}
+#statusarea,#settingsForm>div:last-child{background-color:transparent !important}
+input[type=checkbox],input[type=radio]{accent-color:#2F7CF6}
+a{color:#6FA4FF !important}
+/* v2: remove theme backgrounds on labels/rows, more compact */
+#settingsRegion .settingSection div:not(.collapsableSection):not([class*="custom-select"]),#settingsRegion .settingSection td,#settingsRegion .settingSection th,#settingsRegion .settingSection tr,#settingsRegion .settingSection li,#settingsRegion .prefHead:not(.collapsableSection),#settingsRegion .prefDesc,#settingsRegion .groupHead,#settingsRegion div.even,#settingsRegion div.odd,#settingsRegion td.even,#settingsRegion td.odd{background:transparent !important;background-color:transparent !important}
+#settingsRegion .settingSection{padding:4px 14px !important;margin:8px 0 !important}
+#settingsRegion .settingSection .settingGroup,#settingsRegion .settingGroup,.msk-is-non-touch #settingsRegion .settingSection .settingGroup{margin-bottom:6px !important}
+#settingsRegion .settingSection .prefHead:not(.collapsableSection),.msk-is-non-touch #settingsRegion .settingSection .prefHead:not(.collapsableSection){padding:0 6px 0 0 !important;margin-top:6px !important;min-height:0 !important;line-height:1.3}
+#settingsRegion .prefDesc{padding:0 !important;margin:0 0 2px !important;font-size:12px;line-height:1.3}
+#settingsRegion .prefs{line-height:1.3;margin-top:0 !important}
+#settingsRegion input[type=text],#settingsRegion input[type=number],#settingsRegion input[type=password],#settingsRegion textarea,#settingsRegion .custom-select-opener{padding:3px 8px !important;min-height:0 !important}
+#settingsRegion td,#settingsRegion th{padding-top:1px !important;padding-bottom:1px !important}
+/* v2b: remove brown label blocks, compact layout */
+html body #settingsRegion div.settingSection{padding:4px 14px !important;margin:6px 0 !important;min-height:0 !important;height:auto !important}
+html body #settingsRegion div.settingSection div.settingGroup{min-height:0 !important;height:auto !important;padding-bottom:0 !important;margin-bottom:0 !important}
+html body #settingsRegion div.settingSection div.settingGroup div.prefHead[class]{background-color:transparent !important;height:auto !important;padding:4px 6px !important}
+html body #settingsRegion div.settingSection .prefs,html body #settingsRegion div.settingSection div.prefDesc{margin-bottom:0 !important;padding-bottom:2px !important;min-height:0 !important}
+html body #settingsRegion div.settingSection br{display:none}
+html body #settingsRegion a{color:#6FA4FF !important}
+html body #topGraphicMenu1,html body #topGraphicMenu2,html body #topGraphicMenu3,html body #setup_chooser{background:transparent !important;border:0 !important;border-radius:0 !important;box-shadow:none !important}
+html body #homeMenu{background-color:transparent !important}
+/* v3: more room around the help (?) icons */
+@media (min-width:1000px){
+html body #settingsRegion div.settingSection div.settingGroup{padding-left:306px !important}
+html body #settingsRegion div.settingSection div.settingGroup div.prefHead[class]{width:250px !important;padding-right:0 !important}
+html body #settingsRegion .msk-help-btn{left:264px !important}
+}
+html body #settingsRegion .msk-help-btn{margin-left:6px}
+/* v3b: meer ruimte rond de vraagtekens */
+html body #settingsRegion .msk-help-btn{margin-left:10px !important;margin-right:14px !important;vertical-align:middle}
+/* v4: no double box / offset around the page chooser; only the opener is glass */
+html body #topGraphicMenu1,html body #topGraphicMenu2,html body #topGraphicMenu3,html body #setup_chooser{background:transparent !important;background-color:transparent !important;border:0 !important;border-radius:0 !important;box-shadow:none !important;padding:0 !important;margin:0 !important}
+html body #topGraphicMenu3{height:auto !important;min-height:0 !important}
+html body #setup_chooser .custom-select-container{width:100% !important;margin:0 !important}
+html body #setup_chooser .custom-select-opener{margin:0 !important;width:100% !important;box-sizing:border-box}
+/* v5: table rows/cells transparent everywhere (e.g. plugin style editor) */
+html body #settingsRegion table,html body #settingsRegion tbody,html body #settingsRegion tr,html body #settingsRegion td,html body #settingsRegion th,html body #settingsRegion td.even,html body #settingsRegion td.odd,html body #settingsRegion tr.even,html body #settingsRegion tr.odd,html body #settingsRegion .cchStyleTable,html body #settingsRegion .cchStyleTable td,html body #settingsRegion .cchStyleTable th,html body #settingsRegion .cchItemRow,html body #settingsRegion .cchItemRow td{background:transparent !important;background-color:transparent !important}
+/* v6: colour swatches keep their own colour (inline style) */
+html body #settingsRegion button.cchSwatch{border:1px solid rgba(210,218,230,.3) !important}
+/* v7: groene cellen van de CustomClockHelper-stijltabel transparant */
+html body #settingsRegion table.cchStyleTable td,html body #settingsRegion table.cchStyleTable tr,html body #settingsRegion table.cchStyleTable tbody,html body #settingsRegion table.cchStyleTable th{background-color:transparent !important;background-image:none !important}
+/* v8: no leftover underline under the dropdowns (hidden native select / opener) */
+html body #settingsRegion .custom-select-container select,html body #settingsRegion .custom-select-container select:not([multiple]){border:0 !important;border-bottom:0 !important;background-image:none !important;box-shadow:none !important;outline:0 !important}
+html body #settingsRegion .custom-select-container{border:0 !important;box-shadow:none !important}
+html body #settingsRegion .custom-select-opener:focus{border:1px solid #2F7CF6 !important;outline:0 !important}
+/* v9: narrow layout (<1000px): help icon sits after the label, not over it */
+@media (max-width:999px){
+html body #settingsRegion .msk-help-btn{position:static !important;left:auto !important;float:left;margin:0 0 0 8px !important;vertical-align:middle}
+}
+/* v9c: vraagteken naast het label (geen overlap), geen lijnen onder pulldowns */
+html body #settingsRegion div.settingGroup div.prefHead[class]{display:flex !important;flex-direction:row !important;justify-content:flex-end !important;align-items:center !important;gap:8px}
+html body #settingsRegion div.settingGroup .prefHead .msk-help-btn{position:static !important;order:2;margin:0 !important;flex:none;left:auto !important}
+html body #settingsRegion .custom-select-container select,html body #settingsRegion select{border:0 !important;border-bottom:0 !important;background:transparent !important;box-shadow:none !important}
+html body #settingsRegion .custom-select-panel{border-width:0 !important}
+html body #settingsRegion .custom-select-opener[aria-expanded=true]+select+.custom-select-panel{border-width:1px !important}
+/* v11: label vast 250px breed zodat het vraagteken er niet doorheen valt */
+html body #settingsRegion div.settingGroup > div.prefHead[class]{box-sizing:border-box !important;width:250px !important;padding-right:0 !important;float:left}
+/* v12: empty dropdown (empty selected option) keeps normal height */
+html body #settingsRegion .custom-select-opener{min-height:30px !important;min-width:100px !important;box-sizing:border-box}
+html body #settingsRegion .custom-select-opener:empty::before,html body #settingsRegion .custom-select-opener span:empty::before{content:"\00a0"}
+/* v13: lege pulldown toont een placeholder */
+html body #settingsRegion .custom-select-container:has(> :is(select#property_backgroundtype,select[name="property_backgroundtype"])) .custom-select-opener > span:empty::before{content:"Standaard (zwart)";opacity:.6;white-space:nowrap}
+html body #settingsRegion .custom-select-container:has(> :is(select#property_backgroundtype,select[name="property_backgroundtype"])){min-width:170px}
+html body #settingsRegion .custom-select-container:has(> :is(select#property_backgroundtype,select[name="property_backgroundtype"])) .custom-select-opener{min-width:170px !important}
+/* v15: geen onnodige scrollbalk: hoogte volgt de inhoud, scrollen alleen als het echt niet past */
+html body #settingsRegion #innerSettingsBlock{height:auto !important;max-height:calc(100vh - 126px) !important;padding-bottom:16px !important;overflow-y:auto !important}
+/* v16: dropdown text further from the left edge (also the page chooser outside #settingsRegion) */
+html body .custom-select-opener,html body #setup_chooser .custom-select-opener,html body #settingsRegion .custom-select-opener{padding-left:14px !important}
+/* v17: no glow/background/outline around checkboxes and radios */
+html body #settingsRegion input[type=checkbox],html body #settingsRegion input[type=radio],html body #settingsRegion input[type=checkbox]:focus,html body #settingsRegion input[type=radio]:focus,html body #settingsRegion input[type=checkbox]:checked,html body #settingsRegion input[type=radio]:checked,html body #settingsRegion input[type=checkbox]:hover{background:transparent !important;background-color:transparent !important;box-shadow:none !important;border:0 !important;outline:0 !important;filter:none !important;-webkit-backdrop-filter:none !important;backdrop-filter:none !important;text-shadow:none !important}
+html body #settingsRegion input[type=checkbox]:before,html body #settingsRegion input[type=radio]:before,html body #settingsRegion input[type=checkbox]:after,html body #settingsRegion input[type=radio]:after{box-shadow:none !important;text-shadow:none !important;filter:none !important;background:transparent !important;border-color:transparent !important}
+/* v17b: geen achtergrondgloed achter checkboxes en radio's */
+html body #settingsRegion input[type=checkbox],html body #settingsRegion input[type=radio]{background-color:transparent !important;background-image:none !important;box-shadow:none !important;outline:0 !important;border-color:transparent}
+/* v19: rows with a two-line label stay inside the glass frame (label is absolutely positioned, so the row needs a minimum height) */
+@media (min-width:1000px){
+html body #settingsRegion div.settingSection div.settingGroup{min-height:46px !important;box-sizing:border-box}
+}
+/* v20: a bit more room for two-line labels (also below 1000px where the label is a flex row) */
+html body #settingsRegion div.settingSection div.settingGroup{min-height:56px !important;box-sizing:border-box}
+html body #settingsRegion div.settingSection div.settingGroup > div.prefHead[class]{margin-bottom:6px !important}
+/* v21: vaste accentkleur, label bepaalt rijhoogte, geen onnodige scrollbalk */
+html:root{--primary-color:#2F7CF6 !important;--accent-color:#2F7CF6 !important;--active-color:#2F7CF6 !important}
+html body:not(#_):not(#_) #settingsRegion #innerSettingsBlock{padding-top:10px !important;padding-bottom:6px !important;max-height:calc(100vh - 131px) !important}
+html[class*=SETUP_PLUGINS] body:not(#_):not(#_) #settingsRegion #innerSettingsBlock{max-height:calc(100vh - 176px) !important}
+html body:not(#_):not(#_) #settingsRegion div.settingSection div.settingGroup{min-height:0 !important;margin-bottom:0 !important}
+html body:not(#_):not(#_) #settingsRegion .hiddenDesc{overflow:hidden !important}
+html body:not(#_):not(#_) #prefsSubmit{padding:4px 22px !important;margin:0 !important}
+html body:not(#_):not(#_) #settingsRegion .custom-select-opener{padding-right:30px !important}
+html body:not(#_):not(#_) #settingsRegion .custom-select-container,html body:not(#_):not(#_) #settingsRegion .custom-select-container>.custom-select-opener{width:auto !important;min-width:100px !important;max-width:100%}
+@media (min-width:1000px){
+html body:not(#_):not(#_) #settingsRegion div.settingSection div.settingGroup{display:flow-root !important}
+html body:not(#_):not(#_) #settingsRegion div.settingSection div.settingGroup>div.prefHead[class]{position:relative !important;left:auto !important;top:auto !important;float:left !important;margin:0 0 0 -306px !important;padding:5px 0 !important;min-height:0 !important}
+html body:not(#_):not(#_) #settingsRegion div.settingGroup>.msk-help-btn{top:-5px !important}
+}
+/* v22: opengeklapte pulldown boven de kaarten */
+html body:not(#_):not(#_) #settingsRegion .settingSection{-webkit-backdrop-filter:none !important;backdrop-filter:none !important}
+html body:not(#_):not(#_) .custom-select-panel{background:#2A2F39 !important;color:#EEF3FF !important;border-radius:10px !important;z-index:50 !important;box-shadow:0 12px 32px rgba(0,8,32,.55) !important}
+html body:not(#_):not(#_) .custom-select-panel .custom-select-option{background:transparent !important;color:#EEF3FF !important;padding-left:14px !important}
+html body:not(#_):not(#_) .custom-select-panel .custom-select-option.is-selected{background:rgba(47,124,246,.28) !important}
+html body:not(#_):not(#_) .custom-select-panel .custom-select-option.has-focus,html body:not(#_):not(#_) .custom-select-panel .custom-select-option:hover{background:rgba(110,140,190,.35) !important}
+html body:not(#_):not(#_) #settingsRegion #innerSettingsBlock:has(.settingSection:nth-last-of-type(-n+3) .custom-select-opener[aria-expanded=true]){padding-bottom:110px !important}
+
+/* Liquid Glass - menus and dialogs of the Material skin main UI (v2) */
+html body .v-navigation-drawer,html body .v-dialog,html body .v-menu__content{--primary-color:#2F7CF6;--accent-color:#2F7CF6;--active-color:#2F7CF6;--pq-current-color:rgba(110,140,190,.30)}
+html body:not(#_):not(#_) .v-navigation-drawer{background:radial-gradient(500px 360px at 0% 0%,rgba(148,163,184,.30),transparent 65%),radial-gradient(420px 360px at 100% 100%,rgba(130,145,160,.20),transparent 65%),#1B1E24 !important;color:#EEF3FF !important}
+html body:not(#_):not(#_) .v-navigation-drawer .v-navigation-drawer__border,html body:not(#_):not(#_) .v-navigation-drawer .v-list,html body:not(#_):not(#_) .v-navigation-drawer .v-toolbar{background:transparent !important}
+html body:not(#_):not(#_) .v-navigation-drawer .nd-active-player .v-list__tile{background:rgba(110,140,190,.30) !important}
+html body:not(#_):not(#_) .v-menu__content{background:#2A2F39 !important;border:1px solid rgba(210,218,230,.16) !important;border-radius:12px !important;box-shadow:0 12px 32px rgba(0,8,32,.45) !important;color:#EEF3FF}
+html body:not(#_):not(#_) .v-menu__content .v-list,html body:not(#_):not(#_) .v-menu__content .v-card,html body:not(#_):not(#_) .v-menu__content .v-sheet{background:transparent !important;color:#EEF3FF}
+html body:not(#_):not(#_) .v-menu__content .v-list__tile--link:hover{background:rgba(110,140,190,.30) !important}
+html body:not(#_):not(#_) .v-dialog>.v-card{background:#22262F !important;border:1px solid rgba(210,218,230,.16) !important;border-radius:14px !important;color:#EEF3FF}
+html body:not(#_):not(#_) .v-dialog>.v-card .v-list{background:transparent !important}
+html body:not(#_):not(#_) .v-dialog--fullscreen>.v-card{background:radial-gradient(900px 600px at 6% -10%,rgba(148,163,184,.38),transparent 62%),radial-gradient(900px 600px at 100% 100%,rgba(130,145,160,.28),transparent 62%),#1B1E24 !important;border:0 !important;border-radius:0 !important}
+html body:not(#_):not(#_) .v-dialog--fullscreen .v-toolbar,html body:not(#_):not(#_) #iframe-toolbar{background:#2A2F39 !important;border-bottom:1px solid rgba(210,218,230,.16) !important;color:#EEF3FF !important}
+html body:not(#_):not(#_) .v-dialog--fullscreen>.v-card .v-card__text>.v-list{background:rgba(40,44,54,.5) !important;border:1px solid rgba(210,218,230,.16);border-radius:14px;padding:10px 16px !important;box-shadow:0 12px 32px rgba(0,8,32,.45)}
+
+:root:not(#_){--std-background-color:#1b1f27;--background-shadow-color:rgba(27,31,39,.9);--subtoolbar-shadow-color:rgba(27,31,39,.75);--text-shadow-color:#1b1f27;--std-popup-background-color:#262c36;--popup-border-color:#3a424f;--std-scrollbar-thumb-color:#4a5362;--std-scrollbar-thumb-hover-color:#66718a;--browse-header-color:rgba(64,74,92,.3)}
+html body:not(#_):not(#_) #settingsRegion div.settingSection :is(input,label) + br:not(:last-child){display:inline}
+html body:not(#_):not(#_) .v-dialog--fullscreen > .v-card .v-card__text > .v-list{height:auto!important;min-height:0}
+html body:not(#_):not(#_) .v-text-field:not(.v-text-field--solo):not(.lib-search) > .v-input__control > .v-input__slot{background:rgba(20,23,29,.55)!important;border:1px solid rgba(210,218,230,.16);border-radius:10px;padding:0 4px 0 10px;margin:8px 0;min-height:34px;align-items:center}
+html body:not(#_):not(#_) .v-text-field:not(.v-text-field--solo):not(.lib-search) > .v-input__control > .v-input__slot::before,html body:not(#_):not(#_) .v-text-field:not(.v-text-field--solo):not(.lib-search) > .v-input__control > .v-input__slot::after{display:none!important}
+html body:not(#_):not(#_) .v-text-field:not(.v-text-field--solo):not(.lib-search) .v-input__slot input{background:none!important;border:0!important;padding:6px 0!important}
+html body:not(#_):not(#_) .v-text-field:not(.v-text-field--solo):not(.lib-search) .v-label{left:-10px!important;overflow:visible}
+html body:not(#_):not(#_) .v-text-field:not(.v-text-field--solo):not(.lib-search) .v-label--active{transform:translateY(-25px) scale(.75)!important}
+html body:not(#_):not(#_) .v-text-field:not(.v-text-field--solo):not(.lib-search) .v-select__selections{padding:0}
+html body:not(#_):not(#_) .v-text-field:not(.v-text-field--solo):not(.lib-search).v-input--is-focused > .v-input__control > .v-input__slot{border-color:#2f7dfa}
+html body:not(#_):not(#_) .settings-list .v-text-field:not(.v-text-field--solo):not(.lib-search){max-width:420px}
+html body:not(#_):not(#_) .settings-list .v-text-field:not(.v-text-field--solo):not(.lib-search):has(input[type=number]){max-width:130px}
